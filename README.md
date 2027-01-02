@@ -6,7 +6,14 @@ Desenvolvedor de sistemas em PHP/Laravel, JavaScript e MySQL.
 
 ## Catalat
 
-Plataforma de sites e catálogos profissionais com contato pelo WhatsApp.
+### Catalat Catálogo
 
-- [Catalat](https://catalat.com) · [Repositório público](https://github.com/pascoaleti/catalat-public)
-- [Catalat Mini-Sites](https://site.catalat.com) · Sites institucionais personalizáveis por segmento
+Sistema de catálogos profissionais com páginas de produtos e serviços e contato pelo WhatsApp.
+
+[Site](https://catalat.com) · [GitHub](https://github.com/pascoaleti/catalat-public)
+
+### Catalat Mini-Sites
+
+Plataforma para criar sites institucionais multipágina com modelos por segmento e edição visual.
+
+[Site](https://site.catalat.com) · [GitHub](https://github.com/pascoaleti/catalat-mini-sites)
